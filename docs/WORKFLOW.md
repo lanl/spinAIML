@@ -60,4 +60,4 @@ Use the notebook's containing directory as the kernel working directory. In Jupy
 
 Training defaults are 100 epochs, batch size 64, hidden dimension 400, Adam learning rate 0.005, and an 80/20 random split for the five main MFM VAE notebooks. Their instantiated latent dimension is 60. Their loss is summed binary cross-entropy plus KL divergence, equivalent to a KL weight of one.
 
-Save your selected parameters, package versions, random seeds, split indices, and model weights alongside any new results. Generated files are ignored by Git. Before committing an edited notebook, clear its outputs with `python scripts/clean_notebooks.py` from the repository root.
+Save your selected parameters, package versions, random seeds, split indices, and model weights alongside any new results.
