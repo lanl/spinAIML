@@ -11,7 +11,7 @@ This is a source release of the research notebooks, including exploratory varian
 
 ## Open-Source Assertion
 
-**O5072 — Automation for Spin Systems** was approved for **Open-Source Assertion on April 21, 2026**. This reference is included so that the copyright assertion can be confirmed.
+**O# (O5072) — Automation for Spin Systems** was approved for **Open-Source Assertion on April 21, 2026**. This reference is included so that the copyright assertion can be confirmed.
 
 
 ## Getting started
