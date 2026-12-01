@@ -70,6 +70,6 @@ Please cite the paper when using this work. GitHub's **Cite this repository** fe
 
 ## License and data availability
 
-A software license has not yet been selected for this prepared release; see [LICENSE_STATUS.md](LICENSE_STATUS.md). The paper's publication license does not automatically license the source code or experimental data.
+A software license has been selected for this prepared release; see [LICENSE_STATUS.md](LICENSE_STATUS.md).
 
 The data requirements and the paper's availability statement are linked in [docs/DATA.md](docs/DATA.md). Instructions for the maintainer to create the GitHub repository are in [PUBLISHING.md](PUBLISHING.md).
