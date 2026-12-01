@@ -20,19 +20,10 @@ flowchart LR
     C --> G
 ```
 
-## Compact sequence: `mfm_frust_set2/`
-
-Provide `p90mtmor.png` and `p90mtphase.png` in this directory, then open:
-
-1. `Automate_strength_direction.ipynb`
-2. `VAE_generate_image.ipynb`
-3. `Predict_frustration_synthetic.ipynb`
-
-The VAE expects `mfm_segments/` and `mfm_segments_with_arrows/magnetic_moments.csv`; the frustration notebook expects both original and synthetic moment tables and the segmentation image. Execute all prerequisite stages before the corresponding analysis cells. Review the [limitations](REPRODUCIBILITY.md), especially the CSV-to-segment mapping and the one-batch validation export, even for this compact sequence.
 
 ## Detailed analyses: `mfm_image1/`
 
-Provide the `AB1.png`, `AB2.png`, and `AB3.png` input images. The principal notebooks are:
+Provide the `AB1.png`, `AB2.png` input images. The principal notebooks are:
 
 1. `Automate_strength_direction_magnetic_moment.ipynb`
 2. `VAE_generative_image.ipynb`
@@ -45,14 +36,12 @@ Several saved versions use different names for the same stage's outputs. Before 
 
 | Producer / consumer | Current path difference |
 | --- | --- |
-| Segmentation → VAE | Segmentation writes `mfm_segments_with_arrows_arrow_color_updated/magnetic_moments.csv`; the VAE reads `mfm_segments_with_directional_arrows/magnetic_moments.csv` |
+| Segmentation → VAE | Segmentation writes `mfm_segments_with_arrows/magnetic_moments.csv`; the VAE reads `mfm_segments_with_directional_arrows/magnetic_moments.csv` |
 | Segmentation → frustration | Frustration notebooks read `mfm_segments_with_arrows/` |
-| VAE → frustration | VAE arrow generation writes `synthetic_mfm_segments_with_arrows_updated_arrow_color/`; frustration reads `synthetic_mfm_segments_with_arrows/` |
+| VAE → frustration | VAE arrow generation writes `synthetic_mfm_segments_with_arrows/`; frustration reads `synthetic_mfm_segments_with_arrows/` |
 | VAE reconstruction → image comparisons | A reconstruction cell saves `reconstructed_synthetic_mfm_image_with_directional_updated_arrows.png`; comparison cells also refer to `reconstructed_synthetic_mfm_image_with_directional_arrows.png` |
 
 For a fresh run, using `mfm_segments_with_arrows/`, `synthetic_mfm_segments_with_arrows/`, and `reconstructed_synthetic_mfm_image_with_directional_arrows.png` consistently is one option. Choose one naming convention for that run; the archived source names have been preserved rather than assuming that existing results from different variants are equivalent.
-
-`Highlight_artifacts.ipynb` is an additional inspection step. `cleaned_code.py` is an earlier standalone preprocessing variant with top-level execution and different intermediate-directory assumptions; it is not a packaged command-line entry point.
 
 ## Relaxed configuration: `mfm_relax_set1/`
 
